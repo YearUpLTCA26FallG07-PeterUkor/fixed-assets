@@ -5,7 +5,7 @@ public class CreditCard implements Valuable {
     private double balance; // how much is owed
     private double creditLimit;
 
-    public CreditCard(String cardNumber, double balance, double creditLimit, double annualPercentageRate) {
+    public CreditCard(String cardNumber, double balance, double creditLimit) {
         this.cardNumber = cardNumber;
         this.balance = balance;
         this.creditLimit = creditLimit;
